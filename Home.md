@@ -1,1 +1,2 @@
-Welcome to the mini-min wiki!
+# 🗃️ mini-min Server Wiki
+34기 NOW SOPT Server Part 키워드 과제 정리용 위키입니다.
