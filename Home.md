@@ -1,3 +1,14 @@
 # 🗃️ mini-min Server Wiki
-2024.03.23-07.27
+2024.03.23-07.27   
 34기 NOW SOPT Server Part 키워드 과제 정리용 위키입니다.   
+
+|순번|날짜|커리큘럼|키워드|
+|---|---|---|---|
+|1차|2024.03.30|JAVA, OOP(객체지향 프로그래밍), Spring Boot|`this` `Generic` `final` `this` `super` `SOLID 원칙` `DI` `Java Record`|
+|2차|2024.04.06|HTTP와 API통신|
+|3차|2024.04.20|Database - PostgreSQL, JPA|
+|4차|2024.04.27|AWS RDS, EC2, Nginx를 이용한 서버 배포|
+|5차|2024.05.11|전 파트 합동세미나|
+|6차|2024.05.18|AWS S3 Multipart 통신, Spring Security|
+|7차|2024.05.25|Nginx, AWS Code Deploy를 활용한 CI/CD|
+|8차|2024.06.22|For AppJam: Docker CI/CD와 MongoDB|
