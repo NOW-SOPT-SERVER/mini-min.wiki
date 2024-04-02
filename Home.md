@@ -4,7 +4,7 @@
 
 |순번|날짜|커리큘럼|키워드|
 |---|---|---|---|
-|1차|2024.03.30|JAVA, OOP(객체지향 프로그래밍), Spring Boot|`this` `Generic` `final` `this` `super` `SOLID 원칙` `DI` `Java Record`|
+|1차|[2024.03.30](https://github.com/NOW-SOPT-SERVER/mini-min/wiki/1%EC%B0%A8-%EC%84%B8%EB%AF%B8%EB%82%98-%7C-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B3%BC%EC%A0%9C-%EC%A0%95%EB%A6%AC)|JAVA, OOP(객체지향 프로그래밍), Spring Boot|`this` `this()` `Generic` `final` `static` `super` `super()` `SOLID 원칙` `DI` `Java Record`|
 |2차|2024.04.06|HTTP와 API통신|
 |3차|2024.04.20|Database - PostgreSQL, JPA|
 |4차|2024.04.27|AWS RDS, EC2, Nginx를 이용한 서버 배포|
