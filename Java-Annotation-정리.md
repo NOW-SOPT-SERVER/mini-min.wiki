@@ -1,6 +1,6 @@
 | Annotation | Description |
 |--|--|  
-| `@Entity` | 객체와 테이블을 매핑하는 어노테이션 |
+| [`@Entity`](https://github.com/NOW-SOPT-SERVER/mini-min/wiki/Java-Annotation-%EC%A0%95%EB%A6%AC#entity) | 객체와 테이블을 매핑하는 어노테이션 |
 
 <br>
 
