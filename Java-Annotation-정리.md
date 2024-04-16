@@ -1,13 +1,17 @@
 # Common Java Annotation
 | Annotation | Description |
 |--|--|  
+|`@Component`| 
+|`@Bean`|
+|`@Autowired`|
+|`@AllArgsConstructor`|
 |`@RequiredArgsConstructor`|
+|`@NoArgsConstructor`|
 
 # Entity File Java Annotation
 | Annotation | Description |
 |--|--|  
 |`@Entity`|
-|`@NoArgsConstructor`|
 |`@Getter`|
 |`@Id`|
 |`@GeneratedValue`|
@@ -16,7 +20,8 @@
 # Controller File Java Annotation
 | Annotation | Description |
 |--|--|  
-|`@RestController`|
+|`@Controller`|
+|`@RestController`| 
 |`@RequestMapping`|
 |`@RequestBody`|
 |`@PathVariable`|
